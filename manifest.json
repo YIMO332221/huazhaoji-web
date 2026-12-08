@@ -1,0 +1,26 @@
+{
+  "name": "花朝记",
+  "short_name": "花朝记",
+  "description": "雨过天青云破处，这般颜色做花朝 · 双历手账、长情闹钟与花信慢读",
+  "lang": "zh-CN",
+  "start_url": "/huazhaoji-web/",
+  "scope": "/huazhaoji-web/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#DCF2F7",
+  "theme_color": "#DCF2F7",
+  "icons": [
+    {
+      "src": "/huazhaoji-web/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/huazhaoji-web/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
